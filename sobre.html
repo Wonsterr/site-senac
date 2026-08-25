@@ -48,13 +48,17 @@
                 </p>
             </div>
 
-            <form class="formulario">
+            <form action="https://api.web3forms.com/submit" method="POST" class="formulario">
 
-                <input type="text" placeholder="Digite seu nome">
+                <input type="hidden" name="access_key" value="9408ee50-c6c4-4cca-89c8-0f24c9e733f9">
 
-                <input type="email" placeholder="Digite seu e-mail">
+                <input type="text" name="name" placeholder="Digite seu nome" required>
 
-                <textarea placeholder="Digite sua mensagem"></textarea>
+                <input type="email" name="email" placeholder="Digite seu e-mail" required>
+
+                <textarea name="message" placeholder="Digite sua mensagem" required></textarea>
+
+                <input type="hidden" name="redirect" value="https://web3forms.com/success">
 
                 <button type="submit">Enviar Mensagem</button>
 
