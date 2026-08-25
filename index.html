@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Icone do site -->
+    <link rel="stylesheet" href="./assets/img/favicon.ico">
+
+    <!-- Link google fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- link aos (baixa prioridade)-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Meu style (prioridade media)-->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- link responsivo Media (prioridade alta)-->
+    <link rel="stylesheet" href="/assets/css/media.css">
+
+
+    <!-- Nome de guia  -->
+    <title>Senac ti 36</title>
+</head>
+
+
+<body>
+
+    <!-- header.container>ima+nav>a*4^a>button{Meu Senac} -->
+    <header class="container">
+        <img src="./assets/img/logo_senac_default.png" alt="">
+        <nav>
+            <!-- quando precisar linkar um ID utilizamos a # -->
+            <a href="#home">home</a>
+            <a href="#sobre">sobre</a>
+            <a href="#blog">blog</a>
+            <a href="#explore">explorer</a>
+        </nav>
+        <a href=""><button><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                    viewBox="0 0 24 24">
+                    <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                    <path
+                        d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5">
+                    </path>
+                </svg> Meu Senac</button></a>
+
+                <!-- Icone vindo do boxicons  -->
+                <i class="bx bxs-home"></i>
+
+        </path>
+        </svg>
+
+
+    </header>
+    <main>
+
+
+        <!-- section#home>.container>input:search -->
+        <section id="home">
+            <div class="container">
+                <input type="search" placeholder=" O que você Procura?">
+            </div>
+        </section>
+
+        <!-- section#sobre>h2.titulo{Sobre Nós} -->
+        <section id="sobre">
+            <h3 class="titulo" data-aos="fade-up" data-aos-duration="3000">Sobre Nós</h3>
+
+            <!-- .container>.textosobre>h3{Senac São Miguel Paulista}+p+a>button{Ver Mais} -->
+            <div class="container">
+                <div class="textosobre">
+                    <h3>Senac São Miguel Paulista</h3>
+                    <p>Loremy80 ipsum dolor sit amet consectetur adipisicing elit. Aspernatur
+                        ea fuga maxime faceredeserunt odit consectetur porro, vel magni
+                        facilis reiciendis impedit, ullam quam itaque enim.
+                        alias, quae nostrum voluptatum pariatur blanditiis eius qui?
+                        Hic fugit deleniti ab, minus.
+                        necessitatibus architecto vel perferendis nobis reprehenderit, beatae
+                        pariatur explicabo illoquos? ipsum dolor, sit amet consectetur
+                        adipisicing elit. Quibusdam praesentium assumenda
+                        dolore,
+                        perferendis delectus, voluptates laborum nesciunt, possimus
+                        quasi quia voluptate tenetur non eveniet. Temporibus modi porro
+                        magnam natus aliquam.
+
+                    </p>
+                    <a href="./sobre.html"><button>Ver Mais</button></a>
+                </div>
+
+
+                <figure>
+                    <img src="./assets/img/senacSaoMiguel.webp" alt="">
+                    <figcaption>Fachada são miguel</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- section#blog>h2.titulo+.container>h3+p+a>button -->
+        <section id="blog">
+            <h3 class="titulo" data-aos="fade-up" 
+        data-aos-duration="3000">Histórias do Senac</h3>
+
+            <div class="container">
+                <h3>Senac na Minha História</h3>
+                <p>Conheça as histórias na nova seção do Blog</p>
+                <a href=""><button>Conhecer historias</button></a>
+            </div>
+        </section>
+
+
+        <!-- section#explore>h2.titulo+.container>article.cardExplore*2>img+h3+p+a>button -->
+        <section id="explore">
+            <h3 class="titulo" data-aos="fade-up" data-aos-duration="3000">Explore Senac</h3>
+
+            <div class="container">
+
+                <article class="cardExplore forum ">
+                    <img src="./assets/img/logo_senac_explore.png" alt="">
+                    <h3>Diálogo sobre o futuro da educação </h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                        Ipsam, placeat architecto? Id!</p>
+                    <a href=""><button>Fazer Inscrição</button></a>
+                </article>
+
+                <article class="cardExplore pesquisa">
+                    <img src="./assets/img/logo_senac_explore.png" alt="">
+                    <h3>Panorama EPT</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                        Iusto ipsam voluptatum debitis!</p>
+                    <a href=""><button>Conferir pesquisa</button></a>
+                </article>
+
+                <article class="cardExplore campanha">
+                    <img src="./assets/img/logo_senac_explore.png" alt="">
+                    <h3>Quer fazer? <br> Senac</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                        Fugiat autem quam possimus!</p>
+                    <a href=""><button>Conhecer campanha</button></a>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <img src="./assets/img/logo_senac_white.png" alt="">
+            <h3>&copy; Senac TI36 todos os direitos reservados 2026</h3>
+            <a href="tecnicoeminformatica@gmail.com">tecnicoeminformatica@gmail.com</a>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+
+
+
+    <!-- aos -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- carrocel depoimentos -->
+         <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+
+         <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
